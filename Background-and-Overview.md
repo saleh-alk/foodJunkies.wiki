@@ -1,0 +1,1 @@
+A Social Networking website for homemade meals. A user can post pictures and review other people's meal. If they like the food they can order it off the other person.
